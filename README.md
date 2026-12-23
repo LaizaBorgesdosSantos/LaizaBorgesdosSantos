@@ -10,7 +10,7 @@ Analiso dados de mídia e uso IA generativa e automação para transformar dados
 
 ## Portfólio
 
-Meus projetos e meu currículo estão aqui: **https://github.com/LaizaBorgesdosSantos/laizaborgesdosantos.github.io**
+Meus projetos e meu currículo estão aqui: **https://laizaborgesdossantos.github.io/**
 
 e o portifólio de arquitetura e urbanismo aqui: *https://heyzine.com/flip-book/c63a707c6b.html#page/1*
 
